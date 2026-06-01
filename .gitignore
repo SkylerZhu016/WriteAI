@@ -1,0 +1,75 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.template
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Local project data: private settings, worldview, uploaded prose, generated chapters, review sessions, config DB
+/data/
+backend/data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Uploaded/private source documents and large local references
+uploads/
+/references/
+**/uploads/
+**/reference images/
+*.doc
+*.docx
+*.rtf
+*.odt
+*.pdf
+
+# Build output and dependencies
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+build/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# OpenCode/local agent artifacts
+.omo/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Private scratch notes that may contain story details or local requirements
+初步要求.txt

@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+jieba
+chardet
+openai
+pydantic
+aiofiles
+cryptography
+matplotlib
+aiosqlite
+httpx
+python-multipart
