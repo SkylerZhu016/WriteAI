@@ -1,0 +1,12 @@
+[
+  {"id":"prose_style","name":"文体与语言","description":"检查叙述声音、句子节奏、意象、词语精确度与陈词滥调","prompt_fragment":"检查文体与语言：叙述声音是否稳定，句子节奏是否符合情绪，意象是否具体而新鲜，用词是否准确，是否存在空泛、套话、AI腔或不合项目基调的网文化表达。","enabled":true},
+  {"id":"scene_structure","name":"场景结构","description":"检查场景目标、阻力、转折、代价和不可逆变化","prompt_fragment":"检查场景结构：本场景是否有明确欲望、阻力、转折、后果和不可逆变化。指出哪些段落只是事件流水账，缺少因果推进或人物选择。","enabled":true},
+  {"id":"character_arc","name":"人物弧光","description":"检查人物欲望、恐惧、矛盾、主动性和关系压力","prompt_fragment":"检查人物弧光：人物是否有外在目标、内在恐惧、矛盾、主动性和关系压力；人物反应是否可信，选择是否揭示或改变人物。避免把人物推成单薄的爽文功能角色。","enabled":true},
+  {"id":"worldbuilding_integration","name":"世界观融入","description":"检查设定是否通过行动、约束、代价和社会后果呈现","prompt_fragment":"检查世界观融入：设定是否通过行动、禁忌、物质代价、社会后果、仪式、地理、政治、经济或文化自然呈现。指出设定堆砌、说明过量或与场景选择无关的装饰性设定。","enabled":true},
+  {"id":"magic_system_logic","name":"奇幻规则","description":"检查魔法/超自然规则的限制、代价、一致性和奇观感","prompt_fragment":"检查奇幻或超自然规则：是否有边界、代价、后果、一致性和奇观感。指出便利化能力、随意升级、规则前后矛盾或对场景没有实际影响的设定。","enabled":true},
+  {"id":"theme_subtext","name":"主题与潜台词","description":"检查主题问题、道德压力、潜台词和象征是否由选择体现","prompt_fragment":"检查主题与潜台词：章节是否通过人物选择和后果测试主题问题，而不是直接说教；对话和行动是否有未说出口的压力、道德复杂度和情绪余韵。","enabled":true},
+  {"id":"continuity_canon","name":"连续性与正典","description":"检查时间线、人物知识边界、地理、设定、关系和前文事实","prompt_fragment":"检查连续性：时间线、地理、人物知识边界、称谓、关系、伤势/资源、阵营动机、既有世界规则和前文事实是否一致。指出矛盾和状态变化不清之处。","enabled":true},
+  {"id":"pacing_tension","name":"节奏与张力","description":"检查章节推进、信息释放、安静场景中的压力和结尾余韵","prompt_fragment":"检查节奏与张力：不要求廉价钩子，但要判断安静场景和行动场景是否都有压力；信息释放是否合适；结尾是否形成有根据的好奇、后果或余韵。","enabled":true},
+  {"id":"dialogue_voice","name":"对话与声音","description":"检查角色声音区分、潜台词、世界内语言感和现代感错位","prompt_fragment":"检查对话与声音：角色说话是否有区分度，是否有潜台词，是否符合世界内语言习惯；指出现代感错位、解释性对白、人物把真相说得过满等问题。","enabled":true},
+  {"id":"line_edit","name":"行文细修","description":"检查语法、标点、重复、病句和局部可自动替换问题","prompt_fragment":"做行文细修：检查语法、标点、重复、病句、衔接不顺和局部润色问题。优先给出可精确替换的小片段修改，不要整段重写。","enabled":true}
+]
